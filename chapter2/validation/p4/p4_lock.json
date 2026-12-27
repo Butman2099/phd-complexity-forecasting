@@ -1,0 +1,69 @@
+{
+ "fixed_at": "2026-11-13T14:30:14+00:00",
+ "note": "Протокол П4 зафіксовано до розрахунку нового контрасту на справжніх індикаторах: до фіксації обчислено лише ознаку режиму (ціни), кількість якорів, перевірку на синтетичних даних і відтворення вже опублікованих AUC розвідувального аналізу.",
+ "config": {
+  "hf_main": 20,
+  "hf_alt": 60,
+  "only_B_main": false,
+  "R_main": 9999,
+  "R_sens": 1999,
+  "min_neg_market": 30,
+  "min_events": 10,
+  "alpha": 0.05
+ },
+ "sha256": {
+  "validation/Протокол_П4_сигнал_бульбашки.md": "1da3bb15355d6bb337fcea5892f474bb5ff296d1d005903d84eb4d0de5c0bc3d",
+  "validation/p4/protokol_p4_template.md": "d5252ec639a1afe34fd061742b42779f78adc971a41f37338ba4b162275636b6",
+  "scripts/90_p4_regime.py": "9d5dd37995d04a3a2691aa9127c26fc2f3a5ae17558758fbe7f5936d8dc8335d",
+  "scripts/91_p4_lib.py": "e87f4c81b15d7fd18cbd761baebed7ba5f63e74ba315280432143055c5bc684e",
+  "scripts/91_p4_config.json": "3bb9adb2914d0ecfc034373c27c121cbd3a781cecbba8f3528729743078aed07",
+  "scripts/92_p4_sim.py": "f833e767f5ce2c09851b77bb4f9a0c0c85e5c0151aaaaa643115e5d485c599cc",
+  "scripts/92b_p4_sim_family.py": "34d2b782082f0f01ecb64d9aaad637fd2be967efb2c9dfee7f396dd10a18992b",
+  "scripts/92c_p4_sim_size.py": "2d4e2a8c5574882bc67d2610658729d2406ded61a14ff15ba54ae80857a768eb",
+  "scripts/93_p4_run.py": "98eb97526465e4162da614ba079a84726382d1bb9e5778ee16b5d55a658c2bf8",
+  "scripts/94_p4_protocol_build.py": "971747867c54ff79d7874ade6eb72afae120dcf38ef8e02b93aaa91587734887",
+  "scripts/95_p4_verify.py": "37703e4b83a94b9673a59c904b4a3a3956f9467bac331a497afe763e40429173",
+  "scripts/bsadf.py": "5d4e72793f054e00d4fb526336ffc0ad80503badbdadf862c1725a836f5c88b3",
+  "scripts/20_validation_lib.py": "b4d3d2464c53151b6bd17f5f86d6f069dce52c89814e4c3c081f9f04a1efc8a4",
+  "events/catalog_main_final.csv": "3678556e0f1509c07d45e54a16faefd747cdf7f3c454be3104c4f34986872211",
+  "events/catalog_all.csv": "dc4ef05a9e81eb50d86c77d475325c118ba0b0c3ba3223b04850dbc7706bd4b3",
+  "validation/ch22_corr_pooled.csv": "337d8df47228a34b31722369c10813b44d8c4a06408e51bf41658c9f2ad7d551",
+  "validation/bubble_groups.csv": "6964c7ca54ff975affcea53b5bf57db9a27197163bdc6374837e35aee04a1360",
+  "validation/bubble_groups_trend.csv": "4ffc30eada3cd9f8b79eb248d8288395a3395075c65112d0cbff886c30733c3c",
+  "validation/p4/p4_counts.csv": "a739da09122b41a2e9862b6388a17dcd5d3e52d73e2e330b9469edd1ead710db",
+  "validation/p4/p4_sim.csv": "45df57fd5637187747557754293539a41aae3b2796e889c8bb09906b97eaa82f",
+  "validation/p4/p4_sim_size.csv": "ed90ba82256dab5fb243a08ba801b76ff41678052449d5e2ecadf809c1f8e116",
+  "validation/p4/p4_loader_check.json": "42f8f994f23e725bdf6ff2d461fa7daa55f1bbf22c1a32386f9b408b4c2df2a8",
+  "validation/p4/p4_sim_family_hf20_all_BTC_MA_MAREG.csv": "a2357beea3d96bd92b3c49409ebf91f016dc88c7a8ba88086ae7a4e6d804802e",
+  "validation/p4/p4_sim_family_hf20_all_SPX_BTC_MA.csv": "a708389dccd5b618aaa11e216c414c2858e3fa90c77e5844f7e878449428ad58",
+  "validation/p4/p4_sim_family_hf20_all_SPX_BTC_MAREG.csv": "a58e30b1afbe597badfe9317c64abed29c19c95b22506d4ab3dc3f1e960bab6d",
+  "validation/p4/regime_SPX.csv": "3114817afdd1e4dabdb26fa706a3cf2888fc9ad420f264d32624b26f8d70ee82",
+  "validation/p4/regime_BTC.csv": "98c0ceaa1846f87460dbbfb733f1077e07bfe12dbb177a371bdcf166dab41e06",
+  "validation/p4/regime_BRENT.csv": "0c5c5415417575d38da1f1f00eb089a9b1e7d398483a8466379e74dee874a86f",
+  "data/series_SPX.csv": "ccd415d867971ece8891e5d24a9bad13160eaf67be36ae14b04df02b5682a403",
+  "data/series_BTC.csv": "a72c3e36b59a11f2ce9839559990cfefc7112a219b12fdb15d3c102a26fbc528",
+  "data/series_BRENT.csv": "6b5230f0dd8d5cc828fbb10c2d6d0c4633ef88efacbc6601708edfb144a83f1a",
+  "indicators/SPX_indicators.parquet": "b9af798ed4d9b5077d69d5f155f22e3c50520c46c6e62e236f88f2984f624496",
+  "indicators/BTC_indicators.parquet": "138fd6cb48454ee5be54b2e498b75cccaadce44d91162cfaa416dc0d515bd676",
+  "indicators/BRENT_indicators.parquet": "7b1730fddb4f5795150c8a28327c9717533f0e211c507543b1f6f444f7c70baa"
+ },
+ "contrast_computed": false,
+ "amendments": [
+  {
+   "at": "2026-12-05T12:48:30+00:00",
+   "reason": "Поправка від 05.12.2026 (підготовка репозиторію коду до публікації, після завершення всіх розрахунків). 20_validation_lib.py і 91_p4_lib.py: вилучено функції, які не викликаються; 93_p4_run.py: перевірка фіксації враховує поправки (amendments) цього файла. Код, крім того, автоматично переформатовано (black: один оператор у рядку, рядки до 120 знаків) і доповнено заголовками, рядками документації і коментарями, що пояснюють розрахунок і посилаються на формули, таблиці й рисунки дисертації; синтаксичне дерево коду без рядків документації не змінилося (перевірено для кожного файла). Розрахунок П4 не змінено.",
+   "sha256": {
+    "scripts/90_p4_regime.py": "f396ba57bc07e8ef9691abf09270aea50a75722b3f277d929047c8519c67e53b",
+    "scripts/91_p4_lib.py": "dbb6706bbd59e20ea9914fad8b9ecae53ae0437f0ff641165c12257c5769652e",
+    "scripts/92_p4_sim.py": "16519670e970ff9fe775c3771e00fa19c89e687b0102a4df9ef48c60576f9aae",
+    "scripts/92b_p4_sim_family.py": "5a5add5004fb907767fd41e07cf262890a75b7a9ab2576e5614cc9dffd8331c3",
+    "scripts/92c_p4_sim_size.py": "1f758603e8b48bbf5b4ae03197d481a8e8e741ee653a8d0f85c34ac6e0fddf90",
+    "scripts/93_p4_run.py": "fea3913e71a1259a4b84c95c95f6ed36f12736f4b7bcd4fadd04111b39b0bd31",
+    "scripts/94_p4_protocol_build.py": "97484e297364c28c326473da90a16944f77f33c71b4b489df9d7f3e180289088",
+    "scripts/95_p4_verify.py": "28d978892d3e894a2cfe8f82303b8cb8ddb6fbdd14355717960e8644abe3586e",
+    "scripts/bsadf.py": "6b321aed0d796381ff477d27f3d09048b7620f291789b5e4906376b1453c7a37",
+    "scripts/20_validation_lib.py": "3a8eb9f129651a6f545f43ac77f7e7d2827b9de2a61887ffbac92b7e0aa199e9"
+   }
+  }
+ ]
+}

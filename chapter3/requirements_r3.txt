@@ -1,0 +1,19 @@
+# Python 3.13.16 (хмара, 15.10.2026); torch — збірка CPU (https://download.pytorch.org/whl/cpu)
+matplotlib==3.11.2
+ml4t-data==0.2.0
+ml4t-diagnostic==0.1.8
+ml4t-engineer==0.1.6
+ml4t-specs==0.1.5
+numpy==2.5.4
+pandas==3.0.6
+pandas_market_calendars==5.5.0
+polars==2.0.0
+polars-runtime-32==2.0.0
+pyarrow==26.0.0
+scikit-base==1.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+sktime==1.2.0
+statsmodels==0.15.0
+torch==2.14.1+cpu
+yfinance==1.7.0

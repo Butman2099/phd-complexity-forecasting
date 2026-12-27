@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Price series and derived results are not distributed (README: "What is not included"),
+# except the Brent vintage of 16.09.2026, which can no longer be downloaded
+chapter1/results/*
+!chapter1/results/.gitkeep
+chapter1/fig/*
+!chapter1/fig/.gitkeep
+chapter2/data/*
+!chapter2/data/README.md
+!chapter2/data/brent_eia_rbrte.csv
+!chapter2/data/.gitkeep
+chapter2/indicators/*
+!chapter2/indicators/.gitkeep
+chapter2/fig/*
+!chapter2/fig/.gitkeep
+chapter2/events/*
+!chapter2/events/prev_catalogs.csv
+!chapter2/events/triggers.csv
+!chapter2/events/catalog_all.csv
+!chapter2/events/catalog_main_final.csv
+chapter2/validation/*
+!chapter2/validation/*.md
+!chapter2/validation/protocol_lock.json
+!chapter2/validation/p4/
+chapter2/validation/p4/*
+!chapter2/validation/p4/*.md
+!chapter2/validation/p4/p4_lock.json
+
+chapter3/data/*
+chapter3/features/*
+chapter3/labels/*
+chapter3/folds/*
+chapter3/results/*
+chapter3/analysis/*
+chapter3/check/*
+chapter3/fig/*
+!chapter3/*/.gitkeep

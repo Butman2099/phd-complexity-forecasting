@@ -1,0 +1,9 @@
+# Пакети для ноутбуків, рисунків і допоміжних кроків; доповнюють chapter2/requirements_r2.txt і chapter3/requirements_r3.txt
+jupyterlab
+ipykernel
+nbformat
+pillow
+SciencePlots==2.2.2
+tabulate
+xlrd
+yfinance

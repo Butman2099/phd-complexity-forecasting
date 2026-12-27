@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the dissertation and the archived release of the code."
+title: "Complexity indicators of financial crashes and their use in trend and volatility forecasting: code of the PhD dissertation"
+type: software
+authors:
+  - family-names: Bielinskyi
+    given-names: Andrii
+    affiliation: "Kyiv National Economic University named after Vadym Hetman"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+license: MIT
+version: "1.0.0"
+# doi: "10.5281/zenodo.0000000"            add after the Zenodo release
+# repository-code: "https://github.com/<account>/phd-complexity-forecasting"
+# date-released: "2026-12-XX"
+keywords:
+  - econophysics
+  - complex systems
+  - financial crashes
+  - early warning signals
+  - entropy
+  - multifractal analysis
+  - recurrence quantification analysis
+  - visibility graph
+  - machine learning
+  - deep learning
+  - trend forecasting
+  - realized volatility
+preferred-citation:
+  type: thesis
+  thesis-type: "PhD dissertation"
+  title: "Моделювання фінансово-економічних процесів із застосуванням штучного інтелекту та теорії складних систем [Modeling financial and economic processes using artificial intelligence and complex systems theory]"
+  authors:
+    - family-names: Bielinskyi
+      given-names: Andrii
+      affiliation: "Kyiv National Economic University named after Vadym Hetman"
+  institution:
+    name: "Kyiv National Economic University named after Vadym Hetman"
+    city: Kyiv
+    country: UA
+  year: 2026

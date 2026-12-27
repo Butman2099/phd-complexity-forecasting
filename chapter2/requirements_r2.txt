@@ -1,0 +1,15 @@
+# Python 3.13.16
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+EntropyHub==2.0
+neurokit2==0.2.13
+ts2vg==1.2.4
+igraph==1.0.0
+networkx==3.6.1
+numba==0.68.0
+fathon==1.4.0
+pyarrow==26.0.0
+matplotlib==3.11.2
+statsmodels==0.15.0
+# Not pinned, needed only for the data download and the figures: xlrd (01_data.py reads the EIA .xls), yfinance (00_download.py), SciencePlots (80-82)

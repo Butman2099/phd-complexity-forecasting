@@ -1,0 +1,10 @@
+{
+ "hf_main": 20,
+ "hf_alt": 60,
+ "only_B_main": false,
+ "R_main": 9999,
+ "R_sens": 1999,
+ "min_neg_market": 30,
+ "min_events": 10,
+ "alpha": 0.05
+}
