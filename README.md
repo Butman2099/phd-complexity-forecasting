@@ -326,7 +326,7 @@ Code: MIT (`LICENSE`). Protocols and documentation: CC BY 4.0 (`LICENSE-CC-BY-4.
 
 ## Citation
 
-Please cite the dissertation and the archived release of this repository (`CITATION.cff`; the Zenodo DOI will be added after the first release).
+Please cite the dissertation and this repository (`CITATION.cff`): <https://github.com/Butman2099/phd-complexity-forecasting>.
 
 ## Українською
 
